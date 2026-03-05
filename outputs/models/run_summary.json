@@ -1,0 +1,12 @@
+{
+  "best_model_name": "HistGradientBoosting_Ordinal",
+  "n_train_rows": 50700,
+  "n_test_rows": 11488,
+  "n_features_after_engineering": 94,
+  "provided_test_metrics": {
+    "mae": 1949.4694921850112,
+    "rmse": 3386.929112417311,
+    "r2": 0.9116029633737841,
+    "mape": 14.022707895247219
+  }
+}

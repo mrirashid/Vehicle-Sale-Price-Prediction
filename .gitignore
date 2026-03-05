@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.cache/
+
+# Local data artifacts
+outputs/models/*.joblib
+outputs/predictions/*.csv
+outputs/eda/*.png
+outputs/eda/*.json
+
+# Keep experiment logs versioned, but allow optional temporary logs
+logs/tmp/
+
+# Large profiling report (exceeds GitHub 100 MB limit)
+DatiumTrain_Profile_Report.html
+
+# Raw source datasets are already provided externally
+*.rpt
